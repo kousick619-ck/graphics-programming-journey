@@ -21,3 +21,7 @@ x86/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
+
+
+# vcpkg generated dependencies
+vcpkg_installed/
